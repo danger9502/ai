@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>四川传媒学院戏剧影视美术设计学院｜2026招生直播</title>
+  <style>
+    :root {
+      --bg-0: #06080f;
+      --bg-1: #0c1322;
+      --bg-2: #131d31;
+      --silver: #c9d4e3;
+      --silver-2: #8ea0b8;
+      --gold: #caa76a;
+      --gold-soft: #b38a4f;
+      --cyan: #72e8ff;
+      --white: #f3f7ff;
+      --line: rgba(202, 215, 235, 0.18);
+      --card: rgba(13, 21, 36, 0.75);
+      --shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(1000px 500px at 15% -10%, rgba(114, 232, 255, 0.14), transparent 58%),
+        radial-gradient(900px 500px at 90% 0%, rgba(202, 167, 106, 0.14), transparent 62%),
+        linear-gradient(180deg, var(--bg-2) 0%, var(--bg-1) 35%, var(--bg-0) 100%);
+      color: var(--white);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        repeating-linear-gradient(120deg, transparent 0 48px, rgba(255,255,255,0.02) 48px 49px),
+        radial-gradient(circle at 65% 10%, rgba(114,232,255,0.06), transparent 28%);
+      mix-blend-mode: screen;
+      z-index: 0;
+    }
+
+    .container {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero {
+      padding: 110px 0 90px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 16px;
+      border: 1px solid rgba(202, 167, 106, 0.4);
+      border-radius: 999px;
+      color: var(--silver);
+      background: rgba(255,255,255,0.04);
+      backdrop-filter: blur(4px);
+      font-size: 13px;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 20px 0 12px;
+      font-size: clamp(32px, 5vw, 60px);
+      line-height: 1.15;
+      letter-spacing: 1px;
+      text-shadow: 0 0 26px rgba(114, 232, 255, 0.2);
+    }
+
+    .hero h1 .highlight {
+      color: var(--gold);
+      text-shadow: 0 0 24px rgba(202, 167, 106, 0.35);
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: var(--silver);
+      margin: 0;
+      font-size: 18px;
+    }
+
+    .meta {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .meta span {
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.02);
+      padding: 7px 13px;
+      border-radius: 8px;
+      color: #d8e4f4;
+      font-size: 14px;
+    }
+
+    .cta-wrap {
+      margin-top: 34px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: none;
+      border-radius: 12px;
+      padding: 13px 22px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+      color: #10151e;
+      box-shadow: 0 10px 28px rgba(202, 167, 106, 0.32);
+    }
+
+    .btn-secondary {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,212,227,0.28);
+      color: var(--white);
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    section {
+      padding: 72px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 22px;
+      font-size: clamp(24px, 3.5vw, 38px);
+      letter-spacing: .6px;
+    }
+
+    .sub {
+      color: var(--silver);
+      margin-top: -6px;
+      margin-bottom: 34px;
+      max-width: 760px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid-3 { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+    .grid-4 { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(4px);
+    }
+
+    .card h3 { margin-top: 0; margin-bottom: 10px; color: #f5f9ff; }
+    .card p, .card li { color: #d2deee; }
+
+    .teacher {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      border: 1px solid rgba(202,167,106,0.5);
+      background: linear-gradient(140deg, #1d2a43, #0f1728 60%, #2f3f5f);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .works {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .work-item {
+      min-height: 120px;
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(160deg, rgba(114,232,255,0.08), rgba(0,0,0,0.08)),
+        rgba(11, 19, 34, 0.82);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .work-item::after {
+      content: "";
+      position: absolute;
+      inset: auto -30% -65% -30%;
+      height: 110px;
+      background: radial-gradient(circle, rgba(202,167,106,0.38), transparent 58%);
+      filter: blur(8px);
+    }
+
+    footer {
+      padding: 40px 0 60px;
+      color: var(--silver-2);
+      font-size: 14px;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      display: none;
+      place-items: center;
+      background: rgba(4, 7, 14, 0.68);
+      backdrop-filter: blur(5px);
+      z-index: 20;
+    }
+
+    .modal-content {
+      width: min(500px, 92%);
+      background: #0b1221;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .modal-content h3 { margin-top: 0; }
+
+    .field { margin-bottom: 12px; }
+    .field label { display: block; margin-bottom: 6px; color: #d4dfef; }
+    .field input, .field select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(201,212,227,0.2);
+      background: rgba(255,255,255,0.03);
+      color: #f1f6ff;
+    }
+
+    .modal-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 10px; }
+    .tip { font-size: 13px; color: #9cb0cb; margin-top: 10px; }
+
+    @media (max-width: 680px) {
+      .hero { padding-top: 88px; }
+      .hero p { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <span class="badge">2026 招生直播 · 戏剧影视美术设计学院</span>
+      <h1>四川传媒学院<br><span class="highlight">戏剧影视美术设计学院</span><br>招生直播专页</h1>
+      <p>聚焦舞台美术、影视场景、数字影像与AI创意设计。这里不仅是专业选择，更是你从灵感到作品、从校园到产业的起点。</p>
+      <div class="meta">
+        <span>直播时间：2026年6月20日 19:30</span>
+        <span>直播平台：官方视频号 / 抖音号</span>
+        <span>对象：高三考生与家长</span>
+      </div>
+      <div class="cta-wrap">
+        <button class="btn btn-primary" id="openBooking">立即预约直播</button>
+        <button class="btn btn-secondary" onclick="document.getElementById('major').scrollIntoView({behavior:'smooth'})">查看专业介绍</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="major">
+      <div class="container">
+        <h2>专业介绍</h2>
+        <p class="sub">学院面向影视工业化与舞台视觉升级需求，培养具有艺术审美、叙事能力与数字工具能力的复合型设计人才。</p>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>戏剧舞台美术设计</h3>
+            <p>强调戏剧情境塑造、舞台空间构成、灯光与装置协同，服务舞台演出与大型文旅项目。</p>
+          </article>
+          <article class="card">
+            <h3>影视美术与场景设计</h3>
+            <p>覆盖剧集、电影、短片场景创建流程，从概念设定到置景落地，实现美术风格统一。</p>
+          </article>
+          <article class="card">
+            <h3>数字视觉与AIGC创作</h3>
+            <p>引入数字绘景、虚拟制片与AIGC辅助工作流，提升创意迭代效率与跨媒体表达能力。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>教师团队</h2>
+        <p class="sub">由高校教授、行业导演组美术指导、舞台设计师共同构成“双师型”教学队伍。</p>
+        <div class="grid grid-3">
+          <article class="card teacher"><div class="avatar">王</div><div><h3>王岚 教授</h3><p>研究方向：舞台空间叙事 / 戏剧视觉系统</p></div></article>
+          <article class="card teacher"><div class="avatar">陈</div><div><h3>陈牧 副教授</h3><p>研究方向：影视美术统筹 / 置景工艺</p></div></article>
+          <article class="card teacher"><div class="avatar">林</div><div><h3>林屿 行业导师</h3><p>研究方向：虚拟制片 / 数字场景开发</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>课程方向</h2>
+        <div class="grid grid-4">
+          <article class="card"><h3>基础造型</h3><p>素描、色彩、构成训练，建立专业视觉表达能力。</p></article>
+          <article class="card"><h3>舞台设计</h3><p>舞台结构、灯光配合、材料工艺与制作管理。</p></article>
+          <article class="card"><h3>影视场景</h3><p>剧本拆解、气质设定、场景系统搭建与美术执行。</p></article>
+          <article class="card"><h3>数字技术</h3><p>三维可视化、虚拟预演、AIGC图像生成与后期整合。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>学生作品</h2>
+        <p class="sub">以下为在校生近年创作方向示例（舞台、影视、数字视觉）。</p>
+        <div class="works">
+          <article class="work-item"><h3>《蜀道》舞台概念设计</h3><p>多层坡道结构与光影诗性表达。</p></article>
+          <article class="work-item"><h3>民国题材剧集场景设定</h3><p>街区空间与道具系统化设计方案。</p></article>
+          <article class="work-item"><h3>虚拟摄影棚视觉包</h3><p>实时渲染场景资产与氛围库构建。</p></article>
+          <article class="work-item"><h3>AIGC分镜视觉探索</h3><p>多风格镜头语汇快速迭代实践。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>就业方向</h2>
+        <div class="grid grid-3">
+          <article class="card"><h3>影视行业</h3><p>影视美术助理、美术设计师、置景管理、艺术指导团队岗位。</p></article>
+          <article class="card"><h3>舞台与演艺</h3><p>剧院舞美、演唱会舞台视觉、文旅演艺空间设计岗位。</p></article>
+          <article class="card"><h3>数字内容与创意公司</h3><p>数字场景设计、视觉策划、AIGC创意执行、品牌空间视觉岗位。</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      四川传媒学院戏剧影视美术设计学院 · 2026招生直播页面（示例）
+    </div>
+  </footer>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-content">
+      <h3>直播预约登记</h3>
+      <div class="field">
+        <label for="name">姓名</label>
+        <input id="name" type="text" placeholder="请输入姓名" />
+      </div>
+      <div class="field">
+        <label for="role">身份</label>
+        <select id="role">
+          <option>考生</option>
+          <option>家长</option>
+          <option>其他关注者</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="phone">联系电话</label>
+        <input id="phone" type="tel" placeholder="请输入手机号" />
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-secondary" id="closeBooking">取消</button>
+        <button class="btn btn-primary" id="submitBooking">确认预约</button>
+      </div>
+      <p class="tip">提示：本示例为前端展示页，提交信息仅保存在浏览器本地，不接入后台系统。</p>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('bookingModal');
+    const openBtn = document.getElementById('openBooking');
+    const closeBtn = document.getElementById('closeBooking');
+    const submitBtn = document.getElementById('submitBooking');
+
+    openBtn.addEventListener('click', () => {
+      modal.style.display = 'grid';
+      modal.setAttribute('aria-hidden', 'false');
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden', 'true');
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+        modal.setAttribute('aria-hidden', 'true');
+      }
+    });
+
+    submitBtn.addEventListener('click', () => {
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const role = document.getElementById('role').value;
+
+      if (!name || !phone) {
+        alert('请填写姓名与联系电话后再提交。');
+        return;
+      }
+
+      const booking = {
+        name,
+        phone,
+        role,
+        time: new Date().toLocaleString()
+      };
+
+      localStorage.setItem('scm_live_booking', JSON.stringify(booking));
+      alert('预约成功！我们将在直播前提醒您。');
+      modal.style.display = 'none';
+      modal.setAttribute('aria-hidden', 'true');
+    });
+  </script>
+</body>
+</html>
